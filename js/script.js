@@ -24,12 +24,17 @@ const skills = [
 // Replace each '#' with your real link.
 // Screenshots go in assets/images/projects/project-1.jpg ... project-6.jpg
 const projects = [
-  ['Blog Post',              'A simple blog website.',          '#', '#'],
-  ['Product Card',           'A product showcase card.',        '#', '#'],
-  ['Responsive Web Layout',  'A responsive website layout.',    '#', '#'],
-  ['Quiz Application',       'A fun quiz web app.',             '#', '#'],
-  ['To-Do List App',         'A simple task manager.',          '#', '#'],
-  ['Company Landing Page',   'A modern company landing page.',  '#', '#']
+  ['Blog Post',              'A simple blog website.',          'https://github.com/phiaahgai/Blog-Post', 'https://blog-post1-gamma.vercel.app/'],
+
+  ['Product Card',           'A product showcase card.',        'https://github.com/phiaahgai/ProjectTracker/tree/main/Task2%20-%20Product%20Card', 'https://product-card2-blush.vercel.app/'],
+
+  ['Responsive Web Layout',  'A responsive website layout.',    'https://github.com/phiaahgai/ProjectTracker/tree/main/Task3%20-%20Responsive%20Webpage%20Layout', 'https://vercel.com/phiaah/responsive-webpage-layout3'],
+
+  ['Quiz Application',       'A fun quiz web app.',             'https://github.com/phiaahgai/ProjectTracker/tree/main/Task4%20-%20Quiz%20Application', 'https://quiz-application4.vercel.app/'],
+
+  ['To-Do List App',         'A simple task manager.',          'https://github.com/phiaahgai/ProjectTracker/tree/main/Task5%20-%20To-Do%20List%20App', 'https://to-do-list-app5.vercel.app/'],
+
+  ['Company Landing Page',   'A modern company landing page.',  'https://github.com/phiaahgai/ProjectTracker/tree/main/Task6%20-%20Company%20Landing%20Page', 'https://company-landing-page6.vercel.app/']
 ];
 
 // Certificates (images go in assets/images/certificates/certificate-1.jpg ... certificate-5.jpg)
