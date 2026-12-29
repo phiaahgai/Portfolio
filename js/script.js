@@ -36,9 +36,9 @@ const projects = [
 const certs = [
   'Cisco Networking Essentials via Women in STEM',
   'Cisco Cybersecurity Essentials via Women in STEM',
-  'Women in STEM AI for Web Development Workshop',
-  'Women in AI and Cloud Bootcamp',
-  'Digital Literacy and AI Usages'
+  'AI for Web Development Workshop',
+  'Women in Cloud and AI Bootcamp',
+  'Digital Literacy and AI Usages' 
 ];
 
 
